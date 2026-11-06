@@ -1,50 +1,34 @@
-# Ursa 贪吃蛇 Demo
+# Ursa 功能测试套件
 
-Demo 只包含贪吃蛇场景及其 C# 规则、输入和编辑器工具。运行时使用引擎默认 Forward 管线。
+默认进入 `Assets/Tests/Menu.ursascene`。菜单从 `TestCatalog.ursaasset` 读取目录，单击“OnGUI 事件与控件”进入独立测试场景。页顶可返回菜单或重载当前场景。也可用 `--scene Tests/OnGUI/OnGUI.ursascene` 直接启动，再返回菜单。
 
-## 资源结构
-
-- `Assets/Snake/Snake.ursascene`：游戏相机、控制器、食物和预先保存的蛇身对象。
-- `Assets/Snake/Board.ursaprefab`：底座和 16×16 个棋盘格，直接保存在 Prefab 中。
-- `Assets/Scripts/Snake/`：游戏规则、固定步长计时和已有对象的显示更新。
-- `Assets/Scripts/Editor/SnakeEditor.cs`：控制器 Inspector、保存菜单和操作说明窗口。
-
-打开场景即可看到完整棋盘、初始蛇身和食物，无需进入 Run。场景预存 256 个蛇身对象，初始启用 3 个；成长、移动和重启只改变已有对象的位置及显隐。脚本不创建棋盘、网格、材质或游戏对象。棋盘外观可直接编辑 Prefab；蛇身和食物的外观保存在场景本地材质中，几何共享引擎内置 Cube。
-
-场景、Prefab 及现有脚本的资产身份保持稳定。`Library/` 是可重建缓存，不属于源资源。
-
-## 构建与运行
-
-从工作区根目录执行：
+引擎构建后先导入项目，再启动 Player：
 
 ```powershell
-cmake -S Engine -B Engine/Build -DURSA_ENABLE_DOTNET=ON -DURSA_PROJECT_DIR=Demo
-cmake --build Engine/Build --parallel --config Release --target UrsaEditor UrsaScriptPlayer UrsaAssetImport UrsaPak
-Engine/Build/Editor/Release/UrsaEditor.exe --project Demo --scene Snake/Snake.ursascene
+Engine/Build/VS2026/Editor/Debug/UrsaAssetImport.exe --project Demo --configuration Debug
+Engine/Build/VS2026/Debug/UrsaScriptPlayer.exe --project Demo
+Engine/Build/VS2026/Editor/Debug/UrsaEditor.exe --project Demo
 ```
 
-独立运行前显式导入：
+## OnGUI 操作与预期
 
-```powershell
-Engine/Build/Editor/Release/UrsaAssetImport.exe --project Demo --configuration Release
-Engine/Build/Release/UrsaScriptPlayer.exe --project Demo --scene Snake/Snake.ursascene
-```
+- 基础控件：Button 在区域内按下并释放只加一次；区域外释放不加。Toggle、Slider 和文本只在输入时改变，Layout/Repaint 不重复编辑。纹理四个区域的颜色和透明度应可辨。
+- 捕获与身份：自定义区域先取得 HotControl 并 Use；下游重叠按钮计数保持零。拖到区域外仍可释放捕获。此页 W 被消费，模拟 W 计数不增加；基础页为未消费对照。添加/移除动态 ID 项后 ExitGUI，后续仍可操作。
+- 文本与裁剪：两个文本字段可分别编辑，Tab/Shift+Tab 切换焦点。测试中文、辅助平面字符、Shift 选区及 Ctrl+A/C/X/V。一次字符提交只插入一次，ValidateCommand 不执行编辑。嵌套组只显示且只命中裁剪内部分。
+- Pause/Step：Pause 中 GUI 继续响应，模拟帧与 Update 计数冻结；Step 推进一帧模拟。恢复、重置、返回再进入后不应重放旧点击或保留焦点。
 
-方向键或 WASD 转向，`P` 暂停/继续，空格重新开始。Editor 的 Run/Stop 使用独立运行副本，停止后保留原始场景。
+屏幕显示真实动作计数和最近 8 条输入事件，不默认显示“通过”。交互观察和截图不能代替 Engine 自动测试的断言。GUI 一帧会调用多次，不应直接在每次 OnGUI 中增加游戏逻辑；首版使用 Rect 手动布局，没有 GUILayout。
 
-打包及运行：
+内置字体支持本页中文，但不覆盖所有 Unicode 字形；emoji 等未覆盖字符可能显示缺字字形，文本值仍须完整保留。Windows 输入法、系统剪贴板和不同 DPI 的实际覆盖情况见 `Engine/Docs/RuntimeGuiValidation.md`。
 
-```powershell
-Engine/Build/Release/UrsaPak.exe --project-root Demo --configuration Release --output Demo/Library/Content.pak
-Engine/Build/Release/UrsaScriptPlayer.exe --pak Demo/Library/Content.pak --scene Snake/Snake.ursascene
-```
+## 扩展测试目录
 
-需要 Visual Studio 2022、CMake、Vulkan SDK、.NET 10 SDK/runtime 和已初始化的引擎依赖。普通 C++ 构建不执行项目资源导入。
+在编辑器中新建并保存独立 Scene，设置有效相机和测试行为，再将稳定 Scene 引用、唯一 ID、中文标题和说明追加到 TestCatalog 的对应列。在 BuildSettings 中按相同顺序启用该 Scene，菜单固定为索引 0。无需修改菜单代码；多项会按窗口高度分页。目录与发布集合不一致会使 DemoSuite 准备验证失败。
 
-## 验证
+正常 LoadScene 保留运行静态字段；实例值、GUI 捕获和焦点随场景重建。重置按钮显式清理本测试自有的共享访问计数后重载，不能把重载场景误解为重启脚本环境。
 
-```powershell
-ctest --test-dir Engine/Build -C Release --output-on-failure -R 'Ursa(SnakeManagedLogic|ProjectSnake|ProjectScenePrefabRoundTrip|ProjectPlaySession|ProjectEditorExtensions)'
-```
+## 自动回归边界
 
-材质、纹理、模型、脚本 API 和渲染管线展示资源由 Engine 的 `Tests/Fixtures/SampleAssets` 保存，仅在测试项目中叠加，不进入 Demo。
+旧 Snake、Rendering 资源及相关 C# 回归已迁到 `Engine/Tests/Fixtures/SampleAssets`，不会混回 Demo。DemoSuite 从本项目独立准备 Assets、Library、用户缓存与 Pak；引擎自动回归仍由 CTest 管理。
+
+原 `ManagedImportRules.json` 的未提交内容与差量保存在 `Engine/Tests/Fixtures/LegacyDemoSettings`。项目源代码属于 Assets/Scripts，生成文件与导入产物只放 Library 或 Engine 构建目录。

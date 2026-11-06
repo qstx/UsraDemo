@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "guid": "2b391477-7d33-55e6-a32e-ff2e3f8f5666",
+  "folder": false,
+  "importer": "",
+  "importerVersion": 0,
+  "settings": {},
+  "scriptTypes": {
+    "Version": 1,
+    "Types": [
+      {
+        "Id": "auto:2b391477-7d33-55e6-a32e-ff2e3f8f5666:Ursa.Demo.Tests.OnGUITest",
+        "TypeName": "Ursa.Demo.Tests.OnGUITest",
+        "Version": 1,
+        "LocalFileId": 1101,
+        "Primary": true,
+        "Legacy": false
+      }
+    ]
+  }
+}

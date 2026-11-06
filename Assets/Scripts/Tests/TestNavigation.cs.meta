@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "guid": "6ebaeb39-058e-50f1-bacd-6b3d63ba9bdf",
+  "folder": false,
+  "importer": "",
+  "importerVersion": 0,
+  "settings": {},
+  "scriptTypes": {
+    "Version": 1,
+    "Types": [
+      {
+        "Id": "auto:6ebaeb39-058e-50f1-bacd-6b3d63ba9bdf:Ursa.Demo.Tests.TestNavigation",
+        "TypeName": "Ursa.Demo.Tests.TestNavigation",
+        "Version": 1,
+        "LocalFileId": 1104,
+        "Primary": true,
+        "Legacy": false
+      }
+    ]
+  }
+}

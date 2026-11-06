@@ -1,0 +1,24 @@
+{
+  "format": "UrsaBuildSettings",
+  "version": 1,
+  "sceneCatalog": {
+    "guid": "ebdde4df-3733-5ea7-b45f-ca847215032b",
+    "localFileId": 1001
+  },
+  "scenes": [
+    {
+      "enabled": true,
+      "scene": {
+        "guid": "6a612125-9d4d-5bf4-be75-f60255d5ce0a",
+        "localFileId": 0
+      }
+    },
+    {
+      "enabled": true,
+      "scene": {
+        "guid": "0596a0d2-8fc4-5abc-8e94-e4d31e29ca90",
+        "localFileId": 0
+      }
+    }
+  ]
+}

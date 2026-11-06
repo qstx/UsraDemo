@@ -1,0 +1,195 @@
+{
+  "activeCamera": "6c2b618f-41a5-45ff-82d0-12faabe86a60",
+  "ambient": {
+    "color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "intensity": 0.10000000149011612
+  },
+  "format": "UrsaScene",
+  "gameObjects": [
+    {
+      "components": [],
+      "enabled": true,
+      "id": "bef99d37-5a59-4fd1-9aa8-67f0c6e04183",
+      "layer": 0,
+      "localTransform": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "name": "Root",
+      "parentId": null,
+      "static": false,
+      "tag": "Untagged"
+    },
+    {
+      "components": [
+        {
+          "data": {
+            "farPlane": 100.0,
+            "nearPlane": 0.10000000149011612,
+            "orthographic": false,
+            "orthographicSize": 5.0,
+            "rendering": {
+              "background": [
+                0.05000000074505806,
+                0.05000000074505806,
+                0.05000000074505806,
+                1.0
+              ],
+              "clearFlags": 0,
+              "cullingMask": 4294967295,
+              "depth": 0.0,
+              "targetHeight": 0,
+              "targetWidth": 0,
+              "type": 0,
+              "viewport": [
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ]
+            },
+            "verticalFovRadians": 0.7853981852531433
+          },
+          "enabled": true,
+          "id": "6c2b618f-41a5-45ff-82d0-12faabe86a60",
+          "type": "ursa.Camera",
+          "version": 1
+        }
+      ],
+      "enabled": true,
+      "id": "625ae6a3-6246-40af-9e82-1813a36abc60",
+      "layer": 0,
+      "localTransform": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "name": "OnGUI Camera",
+      "parentId": null,
+      "static": false,
+      "tag": "Untagged"
+    },
+    {
+      "components": [
+        {
+          "data": {
+            "scriptPayload": {
+              "Fields": {
+                "catalog": {
+                  "$ursaReference": {
+                    "Id": "",
+                    "Kind": "ScriptableObject",
+                    "Resource": {
+                      "guid": "ebdde4df-3733-5ea7-b45f-ca847215032b",
+                      "localFileId": 1001
+                    }
+                  }
+                }
+              },
+              "FormatVersion": 1,
+              "LocalFileId": 1104,
+              "ScriptType": "auto:6ebaeb39-058e-50f1-bacd-6b3d63ba9bdf:Ursa.Demo.Tests.TestNavigation",
+              "SourceGuid": "6ebaeb39-058e-50f1-bacd-6b3d63ba9bdf",
+              "Version": 1
+            },
+            "typeName": "Ursa.Demo.Tests.TestNavigation, Ursa.Game"
+          },
+          "enabled": true,
+          "id": "97c993f5-366e-497d-8409-b8e7c80ae5e1",
+          "type": "ursa.ScriptBehaviour",
+          "version": 1
+        },
+        {
+          "data": {
+            "scriptPayload": {
+              "Fields": {
+                "image": {
+                  "$ursaReference": {
+                    "Id": "",
+                    "Kind": "Texture",
+                    "Resource": {
+                      "guid": "d13b4b9b-66df-5230-b38b-00a8c83839b5",
+                      "localFileId": 0
+                    }
+                  }
+                }
+              },
+              "FormatVersion": 1,
+              "LocalFileId": 1101,
+              "ScriptType": "auto:2b391477-7d33-55e6-a32e-ff2e3f8f5666:Ursa.Demo.Tests.OnGUITest",
+              "SourceGuid": "2b391477-7d33-55e6-a32e-ff2e3f8f5666",
+              "Version": 1
+            },
+            "typeName": "Ursa.Demo.Tests.OnGUITest, Ursa.Game"
+          },
+          "enabled": true,
+          "id": "db0e1576-d27b-4d6c-ad3a-2055fe12e8c1",
+          "type": "ursa.ScriptBehaviour",
+          "version": 1
+        }
+      ],
+      "enabled": true,
+      "id": "f74e3b29-f89f-4c21-87a8-0b92bf986e16",
+      "layer": 0,
+      "localTransform": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "name": "OnGUI Tests",
+      "parentId": null,
+      "static": false,
+      "tag": "Untagged"
+    }
+  ],
+  "id": "0596a0d2-8fc4-5abc-8e94-e4d31e29ca90",
+  "localResourceVersion": 1,
+  "localResources": [],
+  "sceneGraphVersion": 2,
+  "version": 1
+}

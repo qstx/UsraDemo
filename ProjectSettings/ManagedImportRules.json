@@ -3,52 +3,76 @@
   "required": [],
   "sources": [
     {
-      "fingerprint": "a76647bb09c05544",
-      "guid": "9bf784f0-7489-4622-9ce5-334ae31c0fd2",
-      "identities": {},
-      "path": "prj:Scripts/Editor/SnakeEditor.cs"
-    },
-    {
-      "fingerprint": "9dfb3549d35423bc",
-      "guid": "61ebf261-67a3-42c0-95e1-a5956b877d59",
+      "fingerprint": "ec63864d36c0d2dd",
+      "guid": "2b391477-7d33-55e6-a32e-ff2e3f8f5666",
       "identities": {
         "Types": [
           {
-            "Id": "auto:61ebf261-67a3-42c0-95e1-a5956b877d59:Ursa.Demo.Rendering.ScreenTintFeatureAsset",
+            "Id": "auto:2b391477-7d33-55e6-a32e-ff2e3f8f5666:Ursa.Demo.Tests.OnGUITest",
             "Legacy": false,
-            "LocalFileId": 838856799468303050,
+            "LocalFileId": 1101,
             "Primary": true,
-            "TypeName": "Ursa.Demo.Rendering.ScreenTintFeatureAsset",
+            "TypeName": "Ursa.Demo.Tests.OnGUITest",
             "Version": 1
           }
         ],
         "Version": 1
       },
-      "path": "prj:Scripts/Rendering/ScreenTintFeature.cs"
+      "path": "prj:Scripts/Tests/OnGUITest.cs"
     },
     {
-      "fingerprint": "5d630b67fee0c0df",
-      "guid": "7f6ce254-214b-45bb-afa8-e3bb99f58c88",
+      "fingerprint": "c0b213485d4be13a",
+      "guid": "4fbf2fa9-2e51-5f83-a507-68acba23ad0d",
       "identities": {
         "Types": [
           {
-            "Id": "demo.snake-controller",
+            "Id": "auto:4fbf2fa9-2e51-5f83-a507-68acba23ad0d:Ursa.Demo.Tests.TestCatalog",
             "Legacy": false,
-            "LocalFileId": 4788986422269556870,
+            "LocalFileId": 1102,
             "Primary": true,
-            "TypeName": "Ursa.Demo.SnakeController",
+            "TypeName": "Ursa.Demo.Tests.TestCatalog",
             "Version": 1
           }
         ],
         "Version": 1
       },
-      "path": "prj:Scripts/Snake/SnakeController.cs"
+      "path": "prj:Scripts/Tests/TestCatalog.cs"
     },
     {
-      "fingerprint": "33d81c0143712256",
-      "guid": "1c59a5b2-89f6-406c-9d8d-d99229aa3956",
-      "identities": {},
-      "path": "prj:Scripts/Snake/SnakeGame.cs"
+      "fingerprint": "163dbf72f9c3a800",
+      "guid": "35048008-8bae-5359-bbca-8aff88e72571",
+      "identities": {
+        "Types": [
+          {
+            "Id": "auto:35048008-8bae-5359-bbca-8aff88e72571:Ursa.Demo.Tests.TestMenu",
+            "Legacy": false,
+            "LocalFileId": 1103,
+            "Primary": true,
+            "TypeName": "Ursa.Demo.Tests.TestMenu",
+            "Version": 1
+          }
+        ],
+        "Version": 1
+      },
+      "path": "prj:Scripts/Tests/TestMenu.cs"
+    },
+    {
+      "fingerprint": "d3352601a4992bf9",
+      "guid": "6ebaeb39-058e-50f1-bacd-6b3d63ba9bdf",
+      "identities": {
+        "Types": [
+          {
+            "Id": "auto:6ebaeb39-058e-50f1-bacd-6b3d63ba9bdf:Ursa.Demo.Tests.TestNavigation",
+            "Legacy": false,
+            "LocalFileId": 1104,
+            "Primary": true,
+            "TypeName": "Ursa.Demo.Tests.TestNavigation",
+            "Version": 1
+          }
+        ],
+        "Version": 1
+      },
+      "path": "prj:Scripts/Tests/TestNavigation.cs"
     }
   ],
   "version": 1

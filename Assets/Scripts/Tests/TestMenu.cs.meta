@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "guid": "35048008-8bae-5359-bbca-8aff88e72571",
+  "folder": false,
+  "importer": "",
+  "importerVersion": 0,
+  "settings": {},
+  "scriptTypes": {
+    "Version": 1,
+    "Types": [
+      {
+        "Id": "auto:35048008-8bae-5359-bbca-8aff88e72571:Ursa.Demo.Tests.TestMenu",
+        "TypeName": "Ursa.Demo.Tests.TestMenu",
+        "Version": 1,
+        "LocalFileId": 1103,
+        "Primary": true,
+        "Legacy": false
+      }
+    ]
+  }
+}
