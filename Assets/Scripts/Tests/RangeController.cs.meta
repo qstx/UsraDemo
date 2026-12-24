@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "guid": "ba051fc1-b3d7-4149-831f-70e050dfc3b2",
+  "folder": false,
+  "importer": "",
+  "importerVersion": 0,
+  "settings": {},
+  "scriptTypes": {
+    "Version": 1,
+    "Types": [
+      {
+        "Id": "auto:ba051fc1-b3d7-4149-831f-70e050dfc3b2:Ursa.Demo.Tests.RangeController",
+        "TypeName": "Ursa.Demo.Tests.RangeController",
+        "Version": 1,
+        "LocalFileId": 1110,
+        "Primary": true,
+        "Legacy": false
+      }
+    ]
+  }
+}

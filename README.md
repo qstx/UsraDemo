@@ -10,6 +10,16 @@ Engine/Build/VS2026/Debug/UrsaScriptPlayer.exe --project Demo
 Engine/Build/VS2026/Editor/Debug/UrsaEditor.exe --project Demo
 ```
 
+## 第三人称靶场
+
+在菜单选择“第三人称靶场”，也可以给 Player 传入 `--scene Tests/Range/Range.ursascene`。角色落地后按 WASD 移动，按住鼠标右键拖动调整朝向和镜头俯仰，左右方向键也可以转向。镜头靠近墙壁时会收近。点击左上角返回菜单或重置本测试。
+
+- 从起点向左走到青色坡道，向前走到高 2 米的平台，再后退回地面。底部显示接地状态和高度。
+- 重置后同时按 W、D 沿右侧墙面移动。角色应贴墙前进，镜头跟随角色。
+- 按住移动键切走窗口再切回，角色应保持静止，松开重新按下才继续移动。
+
+在引擎构建目录执行 `ctest -C Debug -R "^UrsaDemoSuiteRangeTests$" --output-on-failure`。测试在隔离项目中运行，通过 Player 回放比较 30 和 120 FPS 的轨迹终点，允许误差小于 0.0001 米，并验证菜单往返、鼠标转向和焦点恢复。注入输入无法覆盖操作系统真实窗口切换。
+
 ## OnGUI 操作与预期
 
 - 基础控件：Button 在区域内按下并释放只加一次；区域外释放不加。Toggle、Slider 和文本只在输入时改变，Layout/Repaint 不重复编辑。纹理四个区域的颜色和透明度应可辨。

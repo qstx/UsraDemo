@@ -16,17 +16,24 @@
         "localFileId": 0
       },
       "ids": [
-        "ongui"
+        "ongui",
+        "range"
       ],
       "titles": [
-        "OnGUI 事件与控件"
+        "OnGUI 事件与控件",
+        "第三人称靶场"
       ],
       "descriptions": [
-        "基础控件、事件消费、捕获、焦点、Unicode、动态列表与裁剪。"
+        "基础控件、事件消费、捕获、焦点、Unicode、动态列表与裁剪。",
+        "键鼠移动、跟随镜头、上下坡与沿墙滑动。"
       ],
       "scenes": [
         {
           "guid": "0596a0d2-8fc4-5abc-8e94-e4d31e29ca90",
+          "localFileId": 0
+        },
+        {
+          "guid": "57094c28-f81c-4217-8f52-0189ec891ca0",
           "localFileId": 0
         }
       ]

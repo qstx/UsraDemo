@@ -19,6 +19,13 @@
         "guid": "0596a0d2-8fc4-5abc-8e94-e4d31e29ca90",
         "localFileId": 0
       }
+    },
+    {
+      "enabled": true,
+      "scene": {
+        "guid": "57094c28-f81c-4217-8f52-0189ec891ca0",
+        "localFileId": 0
+      }
     }
   ]
 }
