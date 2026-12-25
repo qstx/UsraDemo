@@ -1,0 +1,161 @@
+{
+  "format": "UrsaPrefab",
+  "gameObjects": [
+    {
+      "components": [
+        {
+          "data": {
+            "instantiated": false,
+            "mesh": {
+              "asset": {
+                "guid": "00a0adcc-a182-4984-903c-92c73f5b6b40",
+                "localFileId": 0
+              },
+              "kind": "asset"
+            }
+          },
+          "enabled": true,
+          "id": "90f06314-4c16-4482-a461-4292f01dbeda",
+          "type": "ursa.MeshFilter",
+          "version": 1
+        },
+        {
+          "data": {
+            "castShadows": true,
+            "materials": [
+              {
+                "instantiated": false,
+                "value": {
+                  "id": "78875f0d-d37f-4e42-86c1-21b9782597ac",
+                  "kind": "local"
+                }
+              }
+            ],
+            "receiveShadows": true
+          },
+          "enabled": true,
+          "id": "7ec174bd-8e58-47dd-a19f-8120a329b7ad",
+          "type": "ursa.MeshRenderer",
+          "version": 2
+        },
+        {
+          "data": {
+            "isTrigger": false,
+            "radius": 0.5
+          },
+          "enabled": true,
+          "id": "910ceb44-3e16-4ae6-bdfc-00077365757e",
+          "type": "ursa.SphereCollider",
+          "version": 1
+        },
+        {
+          "data": {
+            "mass": 1.0,
+            "useGravity": false
+          },
+          "enabled": true,
+          "id": "e265c83e-8285-4e8c-a4d0-791fcad0b18f",
+          "type": "ursa.Rigidbody",
+          "version": 1
+        },
+        {
+          "data": {
+            "scriptPayload": {
+              "Fields": {},
+              "FormatVersion": 1,
+              "LocalFileId": 1111,
+              "ScriptType": "auto:e8241151-a6df-4624-9d16-06fd5cf0f0cf:Ursa.Demo.Tests.RangeBolt",
+              "SourceGuid": "e8241151-a6df-4624-9d16-06fd5cf0f0cf",
+              "Version": 1
+            },
+            "typeName": "Ursa.Demo.Tests.RangeBolt, Ursa.Game"
+          },
+          "enabled": true,
+          "id": "390bff79-9eb0-4cd4-aad1-ab6cd38f6a94",
+          "type": "ursa.ScriptBehaviour",
+          "version": 1
+        }
+      ],
+      "enabled": true,
+      "id": "800e0822-c6f0-48bd-a67a-f3aa935a1adb",
+      "layer": 0,
+      "localTransform": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.2800000011920929,
+          0.2800000011920929,
+          0.2800000011920929
+        ]
+      },
+      "name": "Bolt",
+      "parentId": null,
+      "static": false,
+      "tag": "Untagged"
+    }
+  ],
+  "id": "c4d358a9-e5fa-41b6-ae6c-8e46beb66b84",
+  "localResourceVersion": 1,
+  "localResources": [
+    {
+      "data": {
+        "keywords": [],
+        "parameters": {
+          "alphaCutoff": 0.5,
+          "alphaMode": "Opaque",
+          "baseColor": [
+            1.0,
+            0.5,
+            0.054999999701976776,
+            1.0
+          ],
+          "sampler": {
+            "linear": true,
+            "repeat": true
+          }
+        },
+        "propertyOverrides": {
+          "_AlphaCutoff": {
+            "float": 0.5,
+            "type": "Range"
+          },
+          "_AlphaMode": {
+            "int": 0,
+            "type": "Int"
+          },
+          "_BaseColor": {
+            "type": "Color",
+            "vector": [
+              1.0,
+              0.5,
+              0.054999999701976776,
+              1.0
+            ]
+          }
+        },
+        "samplerOverridden": false,
+        "shaderId": {
+          "guid": "10000000-0000-4000-8000-000000000001",
+          "localFileId": 0
+        },
+        "shaderPropertyVersion": 1,
+        "textures": {},
+        "type": "Unlit"
+      },
+      "id": "78875f0d-d37f-4e42-86c1-21b9782597ac",
+      "type": "ursa.Material",
+      "version": 1
+    }
+  ],
+  "prefabGraphVersion": 2,
+  "version": 1
+}

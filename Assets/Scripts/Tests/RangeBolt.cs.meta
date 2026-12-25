@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "guid": "e8241151-a6df-4624-9d16-06fd5cf0f0cf",
+  "folder": false,
+  "importer": "",
+  "importerVersion": 0,
+  "settings": {},
+  "scriptTypes": {
+    "Version": 1,
+    "Types": [
+      {
+        "Id": "auto:e8241151-a6df-4624-9d16-06fd5cf0f0cf:Ursa.Demo.Tests.RangeBolt",
+        "TypeName": "Ursa.Demo.Tests.RangeBolt",
+        "Version": 1,
+        "LocalFileId": 1111,
+        "Primary": true,
+        "Legacy": false
+      }
+    ]
+  }
+}

@@ -168,10 +168,20 @@
           "data": {
             "scriptPayload": {
               "Fields": {
+                "boltPrefab": {
+                  "guid": "c4d358a9-e5fa-41b6-ae6c-8e46beb66b84",
+                  "localFileId": 0
+                },
                 "followCamera": {
                   "$ursaReference": {
                     "Id": "8e703c95-ea31-43fd-bb04-16dcaa3bc057",
                     "Kind": "Component"
+                  }
+                },
+                "target": {
+                  "$ursaReference": {
+                    "Id": "c0f00c83-570d-4102-9693-605a75881c6c",
+                    "Kind": "GameObject"
                   }
                 }
               },
