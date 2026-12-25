@@ -40,7 +40,7 @@ public sealed class TestNavigation : Behaviour
 		try
 		{
 			SceneManager.LoadScene(target);
-			if (reset) OnGUITest.ResetSharedState();
+			if (reset && GameObject.GetComponent<OnGUITest>() != null) OnGUITest.ResetSharedState();
 			error = string.Empty;
 		}
 		catch (InvalidOperationException failure) { error = failure.Message; return; }
